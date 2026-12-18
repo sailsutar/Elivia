@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "BVU Parent",
+    "slug": "bvu-parent",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1F3A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "edu.bvu.parent",
+      "infoPlist": {
+        "UIBackgroundModes": ["remote-notification"]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1F3A"
+      },
+      "package": "edu.bvu.parent",
+      "versionCode": 10,
+      "useNextNotificationsApi": true
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#0B1F3A"
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "apiBaseUrl": "https://YOUR_PUBLIC_API_HOST",
+      "eas": {
+        "projectId": "cfc18934-61cd-4bea-9c74-f6414a298a3a"
+      }
+    }
+  }
+}
